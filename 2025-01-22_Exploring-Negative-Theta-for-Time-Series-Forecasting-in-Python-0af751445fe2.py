@@ -71,7 +71,7 @@ def forecast_theta(series, forecast_horizon, theta=2):
 forecast_horizon = 12
 forecast_values = forecast_theta(data["AirPassengers"].values, forecast_horizon)
 # Create future time points
-future_dates = pd.date_range(data.index[-1], periods=forecast_horizon + 1, freq="M")[1:]
+future_dates = pd.date_range(data.index[-1], periods=forecast_horizon + 1, freq="ME")[1:]
 # Visualize the forecast
 plt.figure(figsize=(10, 6))
 plt.plot(data, label="Historical Data", color="blue")

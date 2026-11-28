@@ -2,12 +2,16 @@
 
 # Load the dataset
 
+from pathlib import Path
+
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 from data_io import read_csv
 from sklearn.linear_model import LinearRegression
 from statsmodels.tsa.seasonal import seasonal_decompose
+
+plt.style.use(Path(__file__).with_name("article.mplstyle"))
 
 url = "https://raw.githubusercontent.com/jbrownlee/Datasets/master/airline-passengers.csv"
 data = read_csv(url, parse_dates=["Month"], index_col="Month")
